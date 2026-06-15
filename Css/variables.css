@@ -1,0 +1,16 @@
+/* Spalvų, dydžių ir bendrų reikšmių kintamieji */
+:root{
+    --main-color: #2e8b57;
+    --main-color-dark: #256f47;
+    --accent-color: #e9f6ef;
+    --text-color: #333333;
+    --light-text: #666666;
+    --bg-color: #f4f4f4;
+    --white: #ffffff;
+    --border-color: #dddddd;
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 14px 32px rgba(0, 0, 0, 0.12);
+    --radius: 14px;
+    --transition: 0.3s ease;
+    --max-width: 1100px;
+}

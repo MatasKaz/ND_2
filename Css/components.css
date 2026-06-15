@@ -1,0 +1,176 @@
+/* Pagrindinis svetainės mygtukas */
+.custom-btn{
+    display: inline-block;
+    background: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: bold;
+    transition: background var(--transition), transform var(--transition);
+    cursor: pointer;
+}
+
+.custom-btn:hover{
+    background: var(--main-color-dark);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.small-btn{
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
+/* Bootstrap mygtukų papildomas suderinimas */
+.btn{
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+/* Mygtukų eilės */
+.button-row{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.button-row.left{
+    justify-content: flex-start;
+}
+
+.card-buttons{
+    margin-top: 14px;
+}
+
+/* Pagrindinio puslapio kelionių kortelės */
+.destination-card{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    background: var(--white);
+    padding: 34px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.destination-card.reverse{
+    flex-direction: row-reverse;
+}
+
+.destination-card img{
+    width: 50%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.destination-card img:hover{
+    transform: scale(1.03);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.22);
+}
+/* Kortelės elementai su šešėliu */
+.info-card{
+    background: var(--white);
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.info-card h4,
+.info-card h3{
+    margin-top: 0;
+}
+
+.gallery-card{
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.gallery-card:hover{
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+.gallery-card img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card-body{
+    padding: 20px;
+}
+
+.gallery-card-body h4{
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Vertybių kortelės */
+.values-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.value-card{
+    background: #fafafa;
+    border: 1px solid #ececec;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.value-card h4{
+    margin-top: 0;
+    color: var(--main-color);
+}
+/* Lentelė */
+.table-wrapper{
+    overflow-x: auto;
+    margin-top: 20px;
+}
+/* Lentelės dizainas kelionių pasiūlymams */
+
+.travel-table{
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.travel-table thead th{
+    background: var(--main-color);
+    color: white;
+    padding: 14px;
+    text-align: center;
+}
+
+.travel-table tbody td{
+    padding: 14px;
+    text-align: center;
+    border: 1px solid #e5e5e5;
+    background: #fcfcfc;
+}
+
+.travel-table tbody tr:nth-child(even) td{
+    background: #f7f7f7;
+}
+
+.travel-table tbody tr:hover td{
+    background: var(--accent-color);
+}
